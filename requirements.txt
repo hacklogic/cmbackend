@@ -1,0 +1,19 @@
+
+# requirements.txt - Updated without NumPy and OpenCV
+Flask==2.3.2
+Flask-SQLAlchemy==3.0.5
+Flask-Migrate==4.0.4
+Flask-CORS==4.0.0
+Flask-JWT-Extended==4.5.2
+pyotp==2.9.0
+qrcode==7.4.2
+Pillow==10.0.0
+pyzbar==0.1.9
+python-dotenv==1.0.0
+gunicorn==21.2.0
+
+
+
+
+
+
